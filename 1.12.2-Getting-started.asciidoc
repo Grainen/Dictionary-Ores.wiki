@@ -8,3 +8,44 @@
 . Aluminum Ore: oreAluminum
 . Aluminum Ingot: ingotAluminum
 . Block of Aluminum: blockAluminum
+. Copper Ore: oreCopper
+. Copper Ingot: ingotCopper
+. Block of Copper: blockCopper
+. XP Ore: oreXP
+. Netherrack XP Ore: oreNetherrackXP
+. Lead Ore: oreLead
+. Lead Ingot: ingotLead
+. Block of Lead: blockLead
+. Crystal Cluster: oreCrystal
+. Crystal: gemCrystal
+. Tin Ore: oreTin
+. Tin Ingot: ingotTin
+. Block of Tin: blockTin
+. Silver Ore: oreSilver
+. Silver Ingot: ingotSilver
+. Block of Silver: blockSilver
+. Ruby Ore: oreRuby
+. Ruby: gemRuby
+. Block of Ruby: blockRuby
+. Sapphire Ore: oreSapphire
+. Sapphire: gemSapphire
+. Block of Sapphire: blockSapphire
+. Topaz Ore: oreTopaz
+. Topaz: gemTopaz
+. Block of Topaz: blockTopaz
+. Amethyst Ore: oreAmethyst
+. Amethyst: gemAmethyst
+. Block of Amethyst: blockAmethyst
+. Tungsten Ore: oreTungsten
+. Tungsten Ingot: ingotTungsten
+. Block of Tungsten: blockTungsten
+. Uranium Ore: oreUranium
+. Platinum Ore: orePlatinum
+. Platinum Ingot: ingotPlatinum
+. Block of Platinum: blockPlatinum
+. Lithium Ore: oreLithium
+. Lithium Ingot: ingotLithium
+. Block of Lithium: blockLithium
+. Lunite Ore: oreLunite
+. Lunite Ingot: ingotLunite
+. Block of Lunite: blockLunite
