@@ -1,5 +1,7 @@
 # List of tags
 
+*Ore, block and item tags*
+
 . Hardstone: blockHardstone
 . Glowstone Ore: oreGlowstone
 . Calamitanium Ore: oreLavastone
