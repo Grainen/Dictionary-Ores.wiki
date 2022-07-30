@@ -1,1 +1,1 @@
-# Welcome to the Dictionary-Ores wiki!
+# Welcome to the Dictionary Ores wiki!
