@@ -51,3 +51,7 @@
 . Lunite Ore: oreLunite
 . Lunite Ingot: ingotLunite
 . Block of Lunite: blockLunite
+. Magicite Ore: oreMagicite
+. Magicite Dust Tier 1: dustMagiciteTier1
+. Magicite Ingot Tier 1: ingotMagiciteTier1
+. Magicite Block Tier 1: blockMagiciteTier1
